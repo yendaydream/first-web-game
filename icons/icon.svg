@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="第一個網頁遊戲">
+  <rect width="512" height="512" rx="96" fill="#14110e"/>
+  <circle cx="256" cy="256" r="168" fill="#e23b16"/>
+  <circle cx="256" cy="256" r="132" fill="#ff8a1e"/>
+  <circle cx="256" cy="256" r="86" fill="#ffd56a"/>
+  <ellipse cx="214" cy="196" rx="36" ry="22" fill="#fff6d2" transform="rotate(-18 214 196)"/>
+</svg>
